@@ -22,7 +22,7 @@ from lxml import etree
 
 HERE = Path(__file__).parent
 WORDNET = HERE / 'ukrajinet.xml'
-DTD = HERE / 'WN-LMF-1.1.dtd'
+DTD = HERE / 'WN-LMF-1.4.dtd'   # the version the DOCTYPE of ukrajinet.xml names
 
 
 def wn_errors(path: Path) -> dict[str, dict]:
@@ -78,12 +78,14 @@ def test_wn_validate_reports_no_error():
 
 
 def test_ukrajinet_is_valid_against_the_dtd():
+    with open(WORDNET, encoding='utf-8') as lines:
+        assert DTD.name in next(line for line in lines if line.startswith('<!DOCTYPE'))
     errors = dtd_errors(WORDNET)
     assert not errors, f'{len(errors)} errors, the first are:\n' + '\n'.join(errors[:40])
 
 
 LEXICON = '''<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE LexicalResource SYSTEM "http://globalwordnet.github.io/schemas/WN-LMF-1.1.dtd">
+<!DOCTYPE LexicalResource SYSTEM "https://globalwordnet.github.io/schemas/WN-LMF-1.4.dtd">
 <LexicalResource xmlns:dc="https://globalwordnet.github.io/schemas/dc/">
  <Lexicon id="wnuk" label="test" language="uk" email="a@example.org"
           license="https://creativecommons.org/licenses/by-sa/4.0/" version="0">
