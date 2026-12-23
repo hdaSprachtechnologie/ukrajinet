@@ -373546,8 +373546,6 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-w91350-z">
   <Lemma partOfSpeech="a" writtenForm="гіркий"/>
-  <Sense id="w91350_70450-a" synset="wnuk-70450-a"/>
-  <Sense id="w91350_4426-a" synset="wnuk-4426-a"/>
   <Sense id="wnuk-w91350-z-97520-a" synset="wnuk-97520-a"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-w91353-z">
@@ -443062,7 +443060,6 @@
  <LexicalEntry id="wnuk-w107341-z">
   <Lemma partOfSpeech="r" writtenForm="кілька"/>
   <Sense id="w107341_101609-r" synset="wnuk-101609-r"/>
-  <Sense id="w107341_104425-r" synset="wnuk-104425-r"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-w107342-z">
   <Lemma partOfSpeech="n" writtenForm="визначення кількісне"/>
@@ -664927,7 +664924,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-край_передній-z">
   <Lemma partOfSpeech="n" writtenForm="край передній"/>
-  <Sense id="wnuk-край передній-z-5804-n" synset="wnuk-5804-n"/>
+  <Sense id="wnuk-край_передній-z-5804-n" synset="wnuk-5804-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-плюмбаго-z">
   <Lemma partOfSpeech="n" writtenForm="плюмбаго"/>
@@ -664939,7 +664936,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-гілка_велика-z">
   <Lemma partOfSpeech="n" writtenForm="гілка велика"/>
-  <Sense id="wnuk-гілка велика-z-14684-n" synset="wnuk-14684-n"/>
+  <Sense id="wnuk-гілка_велика-z-14684-n" synset="wnuk-14684-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-закопуватися-z">
   <Lemma partOfSpeech="v" writtenForm="закопуватися"/>
@@ -664951,7 +664948,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-давати_хабар-z">
   <Lemma partOfSpeech="v" writtenForm="давати хабар"/>
-  <Sense id="wnuk-давати хабар-z-16941-v" synset="wnuk-16941-v"/>
+  <Sense id="wnuk-давати_хабар-z-16941-v" synset="wnuk-16941-v"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-відлунювати-z">
   <Lemma partOfSpeech="v" writtenForm="відлунювати"/>
@@ -664968,11 +664965,11 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-право_приросту_майна-z">
   <Lemma partOfSpeech="n" writtenForm="право приросту майна"/>
-  <Sense id="wnuk-право приросту майна-z-22006-n" synset="wnuk-22006-n"/>
+  <Sense id="wnuk-право_приросту_майна-z-22006-n" synset="wnuk-22006-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-біль_біговий-z">
   <Lemma partOfSpeech="n" writtenForm="біль біговий"/>
-  <Sense id="wnuk-біль біговий-z-24701-n" synset="wnuk-24701-n"/>
+  <Sense id="wnuk-біль_біговий-z-24701-n" synset="wnuk-24701-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-діра-z">
   <Lemma partOfSpeech="n" writtenForm="діра"/>
@@ -664988,11 +664985,11 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-карта_бубнова-z">
   <Lemma partOfSpeech="n" writtenForm="карта бубнова"/>
-  <Sense id="wnuk-карта бубнова-z-29220-n" synset="wnuk-29220-n"/>
+  <Sense id="wnuk-карта_бубнова-z-29220-n" synset="wnuk-29220-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-пристрій_військовий-z">
   <Lemma partOfSpeech="n" writtenForm="пристрій військовий"/>
-  <Sense id="wnuk-пристрій військовий-z-29797-n" synset="wnuk-29797-n"/>
+  <Sense id="wnuk-пристрій_військовий-z-29797-n" synset="wnuk-29797-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-парогенератор-z">
   <Lemma partOfSpeech="n" writtenForm="парогенератор"/>
@@ -665000,7 +664997,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-перетин_увігнутий-z">
   <Lemma partOfSpeech="n" writtenForm="ребро хрестового зводу"/>
-  <Sense id="wnuk-перетин увігнутий-z-30831-n" synset="wnuk-30831-n"/>
+  <Sense id="wnuk-перетин_увігнутий-z-30831-n" synset="wnuk-30831-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-сквер-z">
   <Lemma partOfSpeech="n" writtenForm="сквер"/>
@@ -665040,7 +665037,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-словозміна_дієслова-z">
   <Lemma partOfSpeech="n" writtenForm="словозміна дієслова"/>
-  <Sense id="wnuk-словозміна дієслова-z-49092-n" synset="wnuk-49092-n"/>
+  <Sense id="wnuk-словозміна_дієслова-z-49092-n" synset="wnuk-49092-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-публіка-z">
   <Lemma partOfSpeech="n" writtenForm="публіка"/>
@@ -665058,17 +665055,17 @@
   <Lemma partOfSpeech="n" writtenForm="кінчик"/>
   <Sense id="wnuk-кінчик-z-52309-n" synset="wnuk-52309-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-пов'язаність-z">
+ <LexicalEntry id="wnuk-пов-ap-язаність-z">
   <Lemma partOfSpeech="n" writtenForm="пов'язаність"/>
-  <Sense id="wnuk-пов'язаність-z-54863-n" synset="wnuk-54863-n"/>
+  <Sense id="wnuk-пов-ap-язаність-z-54863-n" synset="wnuk-54863-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-речовина_аналізована-z">
   <Lemma partOfSpeech="n" writtenForm="речовина аналізована"/>
-  <Sense id="wnuk-речовина аналізована-z-55261-n" synset="wnuk-55261-n"/>
+  <Sense id="wnuk-речовина_аналізована-z-55261-n" synset="wnuk-55261-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-речовина_достежувана-z">
   <Lemma partOfSpeech="n" writtenForm="речовина достежувана"/>
-  <Sense id="wnuk-речовина достежувана-z-55261-n" synset="wnuk-55261-n"/>
+  <Sense id="wnuk-речовина_достежувана-z-55261-n" synset="wnuk-55261-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-радіальність-z">
   <Lemma partOfSpeech="n" writtenForm="радіальність"/>
@@ -665113,7 +665110,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-результат_хімічного_аналізу-z">
   <Lemma partOfSpeech="n" writtenForm="результат аналізу"/>
-  <Sense id="wnuk-результат хімічного аналізу-z-67881-n" synset="wnuk-67881-n"/>
+  <Sense id="wnuk-результат_хімічного_аналізу-z-67881-n" synset="wnuk-67881-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-експресивність-z">
   <Lemma partOfSpeech="n" writtenForm="експресивність"/>
@@ -665145,7 +665142,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-відмінюваний_за_часом-z">
   <Lemma partOfSpeech="a" writtenForm="відмінюваний за часом"/>
-  <Sense id="wnuk-відмінюваний за часом-z-98613-a" synset="wnuk-98613-a"/>
+  <Sense id="wnuk-відмінюваний_за_часом-z-98613-a" synset="wnuk-98613-a"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-блискавка-z">
   <Lemma partOfSpeech="n" writtenForm="блискавка"/>
@@ -665161,7 +665158,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-робити_дублікат-z">
   <Lemma partOfSpeech="v" writtenForm="робити дублікат"/>
-  <Sense id="wnuk-робити дублікат-z-112333-v" synset="wnuk-112333-v"/>
+  <Sense id="wnuk-робити_дублікат-z-112333-v" synset="wnuk-112333-v"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-доторк-z">
   <Lemma partOfSpeech="n" writtenForm="доторк"/>
@@ -665194,7 +665191,7 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-член_асоційований-z">
   <Lemma partOfSpeech="n" writtenForm="член асоційований"/>
-  <Sense id="wnuk-член асоційований-z-115603-n" synset="wnuk-115603-n"/>
+  <Sense id="wnuk-член_асоційований-z-115603-n" synset="wnuk-115603-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-шпигунство-z">
   <Lemma partOfSpeech="n" writtenForm="шпигунство"/>
@@ -665485,9 +665482,9 @@
   <Lemma partOfSpeech="n" writtenForm="Callimorpha jacobeae"/>
   <Sense id="wnuk-Callimorpha_jacobeae-z-43681-n" synset="wnuk-43681-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-дьоготь_кам'яний-z">
+ <LexicalEntry id="wnuk-дьоготь_кам-ap-яний-z">
   <Lemma partOfSpeech="n" writtenForm="дьоготь кам'яний"/>
-  <Sense id="wnuk-дьоготь_кам'яний-z-55722-n" synset="wnuk-55722-n"/>
+  <Sense id="wnuk-дьоготь_кам-ap-яний-z-55722-n" synset="wnuk-55722-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-пінка-z">
   <Lemma partOfSpeech="n" writtenForm="пінка"/>
@@ -665563,9 +665560,9 @@
   <Lemma partOfSpeech="n" writtenForm="пристрій підіймальний"/>
   <Sense id="wnuk-пристрій_підіймальний-z-32050-n" synset="wnuk-32050-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-пристрій_пам'ятовий-z">
+ <LexicalEntry id="wnuk-пристрій_пам-ap-ятовий-z">
   <Lemma partOfSpeech="n" writtenForm="пристрій пам'ятовий"/>
-  <Sense id="wnuk-пристрій_пам'ятовий-z-32511-n" synset="wnuk-32511-n"/>
+  <Sense id="wnuk-пристрій_пам-ap-ятовий-z-32511-n" synset="wnuk-32511-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-піддон_для_паперу-z">
   <Lemma partOfSpeech="n" writtenForm="піддон для паперу"/>
@@ -665874,9 +665871,9 @@
   <Lemma partOfSpeech="n" writtenForm="механізм внутрішній"/>
   <Sense id="wnuk-механізм_внутрішній-z-37645-n" synset="wnuk-37645-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-м'ясокомбінат-z">
+ <LexicalEntry id="wnuk-м-ap-ясокомбінат-z">
   <Lemma partOfSpeech="n" writtenForm="м'ясокомбінат"/>
-  <Sense id="wnuk-м'ясокомбінат-z-33263-n" synset="wnuk-33263-n"/>
+  <Sense id="wnuk-м-ap-ясокомбінат-z-33263-n" synset="wnuk-33263-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-установлення-z">
   <Lemma partOfSpeech="n" writtenForm="установлення"/>
@@ -666158,9 +666155,9 @@
   <Lemma partOfSpeech="v" writtenForm="рухатися слідом"/>
   <Sense id="wnuk-рухатися_слідом-z-48508-v" synset="wnuk-48508-v"/>
  </LexicalEntry>
- <LexicalEntry id='wnuk-переміщуватися_"човником"-z'>
+ <LexicalEntry id='wnuk-переміщуватися_-u0022-човником-u0022--z'>
   <Lemma partOfSpeech="v" writtenForm='переміщуватися "човником"'/>
-  <Sense id='wnuk-переміщуватися_"човником"-z-48518-v' synset="wnuk-48518-v"/>
+  <Sense id='wnuk-переміщуватися_-u0022-човником-u0022--z-48518-v' synset="wnuk-48518-v"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-шмигати-z">
   <Lemma partOfSpeech="v" writtenForm="шмигати"/>
@@ -666260,9 +666257,9 @@
   <Lemma partOfSpeech="n" writtenForm="корінь рівняння"/>
   <Sense id="wnuk-корінь_рівняння-z-49086-n" synset="wnuk-49086-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-розв'язок_рівняння-z">
+ <LexicalEntry id="wnuk-розв-ap-язок_рівняння-z">
   <Lemma partOfSpeech="n" writtenForm="розв'язок рівняння"/>
-  <Sense id="wnuk-розв'язок_рівняння-z-49086-n" synset="wnuk-49086-n"/>
+  <Sense id="wnuk-розв-ap-язок_рівняння-z-49086-n" synset="wnuk-49086-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-елементи_матриці_діагональні-z">
   <Lemma partOfSpeech="n" writtenForm="елементи матриці діагональні"/>
@@ -666284,9 +666281,9 @@
   <Lemma partOfSpeech="n" writtenForm="банк кредитний Житловий"/>
   <Sense id="wnuk-банк_кредитний_Житловий-z-51096-n" synset="wnuk-51096-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-з'єднання_послідовне-z">
+ <LexicalEntry id="wnuk-з-ap-єднання_послідовне-z">
   <Lemma partOfSpeech="n" writtenForm="з'єднання послідовне"/>
-  <Sense id="wnuk-з'єднання_послідовне-z-54845-n" synset="wnuk-54845-n"/>
+  <Sense id="wnuk-з-ap-єднання_послідовне-z-54845-n" synset="wnuk-54845-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-довкілля-z">
   <Lemma partOfSpeech="n" writtenForm="довкілля"/>
@@ -666369,9 +666366,9 @@
   <Sense id="wnuk-спирт_винний-z-1026-n" synset="wnuk-1026-n"/>
   <Sense id="wnuk-спирт_винний-z-55889-n" synset="wnuk-55889-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-спирт_95%-z">
+ <LexicalEntry id="wnuk-спирт_95-pc--z">
   <Lemma partOfSpeech="n" writtenForm="спирт 95%"/>
-  <Sense id="wnuk-спирт_95%-z-111407-n" synset="wnuk-111407-n"/>
+  <Sense id="wnuk-спирт_95-pc--z-111407-n" synset="wnuk-111407-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-спирт_чистий-z">
   <Lemma partOfSpeech="n" writtenForm="спирт чистий"/>
@@ -666429,9 +666426,9 @@
   <Lemma partOfSpeech="n" writtenForm="фекула"/>
   <Sense id="wnuk-фекула-z-56717-n" synset="wnuk-56717-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-земля,_викинута_дощовим_черв'яком-z">
+ <LexicalEntry id="wnuk-земля-cm-_викинута_дощовим_черв-ap-яком-z">
   <Lemma partOfSpeech="n" writtenForm="земля, викинута дощовим черв'яком"/>
-  <Sense id="wnuk-земля,_викинута_дощовим_черв'яком-z-56718-n" synset="wnuk-56718-n"/>
+  <Sense id="wnuk-земля-cm-_викинута_дощовим_черв-ap-яком-z-56718-n" synset="wnuk-56718-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-екскременти_морських_птахів-z">
   <Lemma partOfSpeech="n" writtenForm="екскременти морських птахів"/>
@@ -666537,9 +666534,9 @@
   <Lemma partOfSpeech="n" writtenForm="звисання"/>
   <Sense id="wnuk-звисання-z-70089-n" synset="wnuk-70089-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-спосіб,_як_сидить-z">
+ <LexicalEntry id="wnuk-спосіб-cm-_як_сидить-z">
   <Lemma partOfSpeech="n" writtenForm="спосіб, як сидить"/>
-  <Sense id="wnuk-спосіб,_як_сидить-z-70090-n" synset="wnuk-70090-n"/>
+  <Sense id="wnuk-спосіб-cm-_як_сидить-z-70090-n" synset="wnuk-70090-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-влаштування-z">
   <Lemma partOfSpeech="n" writtenForm="влаштування"/>
@@ -667054,9 +667051,9 @@
   <Lemma partOfSpeech="n" writtenForm="ухвала"/>
   <Sense id="wnuk-ухвала-z-63954-n" synset="wnuk-63954-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-розв'язання-z">
+ <LexicalEntry id="wnuk-розв-ap-язання-z">
   <Lemma partOfSpeech="n" writtenForm="розв'язання"/>
-  <Sense id="wnuk-розв'язання-z-4144-n" synset="wnuk-4144-n"/>
+  <Sense id="wnuk-розв-ap-язання-z-4144-n" synset="wnuk-4144-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-вирішення-z">
   <Lemma partOfSpeech="n" writtenForm="вирішення"/>
@@ -667350,9 +667347,9 @@
   <Lemma partOfSpeech="n" writtenForm="сарай для вугілля"/>
   <Sense id="wnuk-сарай_для_вугілля-z-28450-n" synset="wnuk-28450-n"/>
  </LexicalEntry>
- <LexicalEntry id="wnuk-шматок,_затертий_терпугом-z">
+ <LexicalEntry id="wnuk-шматок-cm-_затертий_терпугом-z">
   <Lemma partOfSpeech="n" writtenForm="шматок, затертий терпугом"/>
-  <Sense id="wnuk-шматок,_затертий_терпугом-z-122833-n" synset="wnuk-122833-n"/>
+  <Sense id="wnuk-шматок-cm-_затертий_терпугом-z-122833-n" synset="wnuk-122833-n"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-діра_пацюча-z">
   <Lemma partOfSpeech="n" writtenForm="діра пацюча"/>
