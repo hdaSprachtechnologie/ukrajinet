@@ -373546,8 +373546,6 @@
  </LexicalEntry>
  <LexicalEntry id="wnuk-w91350-z">
   <Lemma partOfSpeech="a" writtenForm="гіркий"/>
-  <Sense id="w91350_70450-a" synset="wnuk-70450-a"/>
-  <Sense id="w91350_4426-a" synset="wnuk-4426-a"/>
   <Sense id="wnuk-w91350-z-97520-a" synset="wnuk-97520-a"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-w91353-z">
@@ -443062,7 +443060,6 @@
  <LexicalEntry id="wnuk-w107341-z">
   <Lemma partOfSpeech="r" writtenForm="кілька"/>
   <Sense id="w107341_101609-r" synset="wnuk-101609-r"/>
-  <Sense id="w107341_104425-r" synset="wnuk-104425-r"/>
  </LexicalEntry>
  <LexicalEntry id="wnuk-w107342-z">
   <Lemma partOfSpeech="n" writtenForm="визначення кількісне"/>
