@@ -11,4 +11,4 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
       - name: Check that ukrajinet.xml is valid WN-LMF
-        run: uv run --no-project --with lxml --with pytest pytest -q
+        run: uv run --no-project --with wn --with lxml --with pytest pytest -q
